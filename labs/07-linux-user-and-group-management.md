@@ -66,12 +66,37 @@ Displays the commands that the current user is permitted to execute using sudo.
 
 ## Screenshots
 
-1. `lab-07-whoami.png` – Current user identification.
-2. `lab-07-id-command.png` – User ID and group information.
-3. `lab-07-groups-command.png` – Group membership.
-4. `lab-07-sudo-whoami.png` – Administrative privilege demonstration.
-5. `lab-07-sudo-permissions.png` – Sudo permissions.
+The following screenshots demonstrate the practical implementation of Linux user identification, group information, and administrative privileges.
 
+### 1. Current User Identification – whoami
+
+Displays the username of the currently logged-in Linux user.
+
+![Current User Identification](../screenshots/lab-07-Linux-User-and-Group-Management/01-whoami.png)
+
+### 2. User and Group Information – id
+
+Displays the User ID (UID), Group ID (GID), and supplementary group memberships.
+
+![User and Group Information](../screenshots/lab-07-Linux-User-and-Group-Management/02-id-command.png)
+
+### 3. Group Membership – groups
+
+Displays the groups associated with the current Linux user.
+
+![Group Membership](../screenshots/lab-07-Linux-User-and-Group-Management/03-groups-command.png)
+
+### 4. Administrative Privileges – sudo whoami
+
+Demonstrates executing a command with elevated privileges using sudo.
+
+![Sudo Whoami](../screenshots/lab-07-Linux-User-and-Group-Management/04-sudo-whoami.png)
+
+### 5. Sudo Permissions – sudo -l
+
+Displays the administrative commands permitted for the current user.
+
+![Sudo Permissions](../screenshots/lab-07-Linux-User-and-Group-Management/05-sudo-permissions.png)
 ## Key Learnings
 
 - Learned how to identify Linux users.
