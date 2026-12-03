@@ -286,43 +286,40 @@ Hello from Linux permissions lab
 
 ---
 
-## Practical Screenshots
 
-All practical screenshots are available in:
 
-`screenshots/lab06-linux-file-permissions/`
+## Screenshots
+
+The following screenshots demonstrate the practical implementation of Linux file permissions and ownership management using Ubuntu.
 
 ### 1. Terminal Setup
-![Terminal Setup](../screenshots/lab06-linux-file-permissions/01-terminal-setup.png)
+
+![Terminal Setup](../screenshots/lab-06-linux-file-permissions/01-terminal-setup.png)
 
 ### 2. Create Practice Directory
-![Create Directory](../screenshots/lab06-linux-file-permissions/02-create-practice-directory.png)
+
+![Create Practice Directory](../screenshots/lab-06-linux-file-permissions/02-create-practice-directory.png)
 
 ### 3. Create Sample Files
-![Sample Files](../screenshots/lab06-linux-file-permissions/03-create-sample-files.png)
+
+![Create Sample Files](../screenshots/lab-06-linux-file-permissions/03-create-sample-files.png)
 
 ### 4. View File Permissions
-![LS Permissions](../screenshots/lab06-linux-file-permissions/04-ls-permissions.png)
+
+![View File Permissions](../screenshots/lab-06-linux-file-permissions/04-view-file-permissions.png)
 
 ### 5. Symbolic Permissions
-![Chmod Symbolic](../screenshots/lab06-linux-file-permissions/05-chmod-symbolic.png)
+
+![Chmod Symbolic](../screenshots/lab-06-linux-file-permissions/05-chmod-symbolic.png)
 
 ### 6. Numeric Permissions
-![Chmod Numeric](../screenshots/lab06-linux-file-permissions/06-chmod-numeric.png)
+
+![Chmod Numeric](../screenshots/lab-06-linux-file-permissions/06-chmod-numeric.png)
 
 ### 7. Directory Permissions
-![Directory Permissions](../screenshots/lab06-linux-file-permissions/07-directory-permissions.png)
 
-### 8. Change File Ownership
-![Chown Ownership](../screenshots/lab06-linux-file-permissions/08-chown-ownership.png)
+![Directory Permissions](../screenshots/lab-06-linux-file-permissions/07-directory-permissions.png)
 
-### 9. Change Directory Ownership
-![Chown Directory](../screenshots/lab06-linux-file-permissions/09-chown-directory.png)
-
-### 10. Final Practical
-![Final Practical](../screenshots/lab06-linux-file-permissions/10-final-practical.png)
-
----
 
 ## Skills Learned
 
