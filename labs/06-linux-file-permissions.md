@@ -294,31 +294,64 @@ The following screenshots demonstrate the practical implementation of Linux file
 
 ### 1. Terminal Setup
 
+Initial Ubuntu terminal setup for the Linux permissions lab.
+
 ![Terminal Setup](../screenshots/lab-06-linux-file-permissions/01-terminal-setup.png)
 
 ### 2. Create Practice Directory
+
+Creating a practice directory using Linux commands.
 
 ![Create Practice Directory](../screenshots/lab-06-linux-file-permissions/02-create-practice-directory.png)
 
 ### 3. Create Sample Files
 
+Creating sample files for practicing Linux permissions.
+
 ![Create Sample Files](../screenshots/lab-06-linux-file-permissions/03-create-sample-files.png)
 
 ### 4. View File Permissions
 
-![View File Permissions](../screenshots/lab-06-linux-file-permissions/04-view-file-permissions.png)
+Using `ls -l` to inspect file permissions and ownership.
+
+![View File Permissions](../screenshots/lab-06-linux-file-permissions/04-ls-permissions.png)
 
 ### 5. Symbolic Permissions
 
-![Chmod Symbolic](../screenshots/lab-06-linux-file-permissions/05-chmod-symbolic.png)
+Changing file permissions using symbolic notation with `chmod`.
+
+![Symbolic Permissions](../screenshots/lab-06-linux-file-permissions/05-chmod-symbolic.png)
 
 ### 6. Numeric Permissions
 
-![Chmod Numeric](../screenshots/lab-06-linux-file-permissions/06-chmod-numeric.png)
+Managing file permissions using numeric notation with `chmod`.
+
+![Numeric Permissions](../screenshots/lab-06-linux-file-permissions/06-chmod-numeric.png)
 
 ### 7. Directory Permissions
 
+Understanding and modifying Linux directory permissions.
+
 ![Directory Permissions](../screenshots/lab-06-linux-file-permissions/07-directory-permissions.png)
+
+### 8. Change File Ownership
+
+Using `chown` to change file ownership.
+
+![Change File Ownership](../screenshots/lab-06-linux-file-permissions/08-chown-ownership.png)
+
+### 9. Change Directory Ownership
+
+Changing ownership of Linux directories using `chown`.
+
+![Change Directory Ownership](../screenshots/lab-06-linux-file-permissions/09-chown-directory.png)
+
+### 10. Final Practical Implementation
+
+Final practical demonstration of Linux file permissions and ownership management.
+
+![Final Practical](../screenshots/lab-06-linux-file-permissions/10-final-practical.png)
+
 
 
 ## Skills Learned
