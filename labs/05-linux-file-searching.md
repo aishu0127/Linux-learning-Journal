@@ -202,39 +202,39 @@ Observe the terminal output and verify that each command performs its expected f
 
 ---
 
+
 ## Practical Screenshots
 
 The following screenshots demonstrate the exercises performed in Ubuntu Linux.
 
 ### 1. Terminal Setup
 
-![Terminal Setup](../screenshots/lab05-linux-file-searching/01-terminal-setup.png)
+![Terminal Setup](../screenshots/lab-05-linux-file-searching/terminal-setup.png)
 
 ### 2. Creating Sample Files
 
-![Create Files](../screenshots/lab05-linux-file-searching/02-create-files.png)
+![Create Files](../screenshots/lab-05-linux-file-searching/create-files.png)
 
 ### 3. Find Command
 
-![Find Command](../screenshots/lab05-linux-file-searching/03-find-command.png)
+![Find Command](../screenshots/lab-05-linux-file-searching/find-command.png)
 
 ### 4. Find File Types
 
-![Find File Types](../screenshots/lab05-linux-file-searching/04-find-file-type.png)
+![Find File Types](../screenshots/lab-05-linux-file-searching/find-file-types.png)
 
 ### 5. Grep Options
 
-![Grep Options](../screenshots/lab05-linux-file-searching/05-grep-options.png)
+![Grep Options](../screenshots/lab-05-linux-file-searching/grep-options.png)
 
 ### 6. Which Command
 
-![Which Command](../screenshots/lab05-linux-file-searching/06-which-command.png)
+![Which Command](../screenshots/lab-05-linux-file-searching/which-command.png)
 
 ### 7. Final Practical Exercise
 
-![Final Practical](../screenshots/lab05-linux-file-searching/lab05-final-practical.png)
+![Final Exercise](../screenshots/lab-05-linux-file-searching/final-exercise.png)
 
----
 
 ## Skills Learned
 
