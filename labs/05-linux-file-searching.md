@@ -216,9 +216,11 @@ The following screenshots demonstrate the exercises performed in Ubuntu Linux.
 
 ![Create Files](../screenshots/lab-05-linux-file-searching/02-create-files.png)
 
+
 ### 3. Find Command
 
 ![Find Command](../screenshots/lab-05-linux-file-searching/03-find-command.png)
+
 
 ### 4. Find File Types
 
