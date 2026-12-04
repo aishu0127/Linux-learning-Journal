@@ -117,7 +117,9 @@ The following screenshots demonstrate the package management exercises performed
 
 ### 7. Final Practical Exercise
 
-![Final Exercise](../screenshots/lab-08-linux-package-management/07-final-practical.png)
+![Final Practical Exercise](../screenshots/lab-08-linux-package-management/07-final-practical-exercise.png)
+
+
 
 ## Skills Learned
 
