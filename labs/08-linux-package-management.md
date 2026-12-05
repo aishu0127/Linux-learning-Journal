@@ -88,28 +88,31 @@ tree ~/package-management
 ```
 
 
+
 ## Practical Screenshots
 
+The following screenshots demonstrate the package management exercises performed in Ubuntu Linux.
+
 ### 1. Ubuntu Version
-![Ubuntu Version](https://raw.githubusercontent.com/aishu0127/Linux-learning-Journal/main/screenshots/lab-08-linux-package-management/01-Ubuntu-version.png)
+![Ubuntu Version](../screenshots/lab-08-linux-package-management/01-ubuntu-version.png)
 
 ### 2. APT Update
-![APT Update](https://raw.githubusercontent.com/aishu0127/Linux-learning-Journal/main/screenshots/lab-08-linux-package-management/02-apt-update.png)
+![APT Update](../screenshots/lab-08-linux-package-management/02-apt-update.png)
 
 ### 3. Install Tree Package
-![APT Install](https://raw.githubusercontent.com/aishu0127/Linux-learning-Journal/main/screenshots/lab-08-linux-package-management/03-apt-install-tree.png)
+![APT Install](../screenshots/lab-08-linux-package-management/03-apt-install-tree.png)
 
 ### 4. Verify Installation
-![Verify Installation](https://raw.githubusercontent.com/aishu0127/Linux-learning-Journal/main/screenshots/lab-08-linux-package-management/04-Verify-installation.png)
+![Verify Installation](../screenshots/lab-08-linux-package-management/04-verify-installation.png)
 
 ### 5. List Available Packages
-![APT List](https://raw.githubusercontent.com/aishu0127/Linux-learning-Journal/main/screenshots/lab-08-linux-package-management/05-apt-list.png)
+![APT List](../screenshots/lab-08-linux-package-management/05-apt-list.png)
 
 ### 6. List Installed Packages
-![Installed Packages](https://raw.githubusercontent.com/aishu0127/Linux-learning-Journal/main/screenshots/lab-08-linux-package-management/06-List-installed-packages.png)
+![Installed Packages](../screenshots/lab-08-linux-package-management/06-list-installed-packages.png)
 
 ### 7. Final Practical Exercise
-![Final Practical Exercise](https://raw.githubusercontent.com/aishu0127/Linux-learning-Journal/main/screenshots/lab-08-linux-package-management/07-Final-practical.png)
+![Final Practical Exercise](../screenshots/lab-08-linux-package-management/07-final-practical.png)
 
 ## Skills Learned
 
