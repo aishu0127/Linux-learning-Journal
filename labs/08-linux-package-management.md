@@ -87,37 +87,32 @@ touch ~/package-management/practice/file3.txt
 tree ~/package-management
 ```
 
+
+
 ## Practical Screenshots
 
 The following screenshots demonstrate the package management exercises performed in Ubuntu Linux.
 
 ### 1. Ubuntu Version
-
-![Ubuntu Version](../screenshots/lab-08-linux-package-management/01-ubuntu-version.png)
+![Ubuntu Version](../screenshots/lab-08-linux-package-management/01-Ubuntu-version.png)
 
 ### 2. APT Update
-
 ![APT Update](../screenshots/lab-08-linux-package-management/02-apt-update.png)
 
 ### 3. Install Tree Package
-
 ![APT Install](../screenshots/lab-08-linux-package-management/03-apt-install-tree.png)
 
 ### 4. Verify Installation
-
-![Verify Installation](../screenshots/lab-08-linux-package-management/04-verify-installation.png)
+![Verify Installation](../screenshots/lab-08-linux-package-management/04-Verify-installation.png)
 
 ### 5. List Available Packages
-
 ![APT List](../screenshots/lab-08-linux-package-management/05-apt-list.png)
 
 ### 6. List Installed Packages
-
-![Installed Packages](../screenshots/lab-08-linux-package-management/06-installed-packages.png)
+![Installed Packages](../screenshots/lab-08-linux-package-management/06-List-installed-packages.png)
 
 ### 7. Final Practical Exercise
-
-![Final Practical Exercise](../screenshots/lab-08-linux-package-management/07-final-practical-exercise.png)
+![Final Practical Exercise](../screenshots/lab-08-linux-package-management/07-Final-practical.png)
 
 
 
