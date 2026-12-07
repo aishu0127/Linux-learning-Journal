@@ -96,23 +96,23 @@ The following screenshots demonstrate the package management exercises performed
 
 ### 1. Ubuntu Version
 
-![Ubuntu Version](../screenshots/lab-08-linux-package-management/01-ubuntu-version.png)
+![Ubuntu Version](../screenshots/lab-08-linux-package-management/%2001-ubuntu-version.png)
 
 ### 2. APT Update
 
-![APT Update](../screenshots/lab-08-linux-package-management/02-apt-update.png)
+![APT Update](../screenshots/lab-08-linux-package-management/%2002-apt-update.png)
 
 ### 3. Install Tree Package
 
-![APT Install](../screenshots/lab-08-linux-package-management/03-apt-install-tree.png)
+![APT Install](../screenshots/lab-08-linux-package-management/%2003-apt-install-tree.png)
 
 ### 4. Verify Installation
 
-![Verify Installation](../screenshots/lab-08-linux-package-management/04-verify-installation.png)
+![Verify Installation](../screenshots/lab-08-linux-package-management/%2004-verify-installation.png)
 
 ### 5. List Available Packages
 
-![APT List](../screenshots/lab-08-linux-package-management/05-apt-list.png)
+![APT List](../screenshots/lab-08-linux-package-management/%2005-apt-list.png)
 
 ### 6. List Installed Packages
 
