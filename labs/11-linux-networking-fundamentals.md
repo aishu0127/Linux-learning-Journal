@@ -97,16 +97,16 @@ sudo ss -tulpn
 ## Screenshots
 
 ### 1. IP Address Information
-![IP Address Information](../screenshots/lab-11-linux-networking-fundamentals/ip-address.png)
+![IP Address Information](../screenshots/lab-11-linux-networking-fundamentals/01-ip-address.png)
 
 ### 2. Ping Connectivity Test
-![Ping Connectivity Test](../screenshots/lab-11-linux-networking-fundamentals/ping-connectivity.png)
+![Ping Connectivity Test](../screenshots/lab-11-linux-networking-fundamentals/02-ping-connectivity.png)
 
 ### 3. Curl HTTP Response
-![Curl HTTP Response](../screenshots/lab-11-linux-networking-fundamentals/curl-response.png)
+![Curl HTTP Response](../screenshots/lab-11-linux-networking-fundamentals/03-curl-response.png)
 
 ### 4. SS Network Sockets
-![SS Network Sockets](../screenshots/lab-11-linux-networking-fundamentals/ss-network-sockets.png)
+![SS Network Sockets](../screenshots/lab-11-linux-networking-fundamentals/04-ss-network-sockets.png)
 
 ## Conclusion
 
