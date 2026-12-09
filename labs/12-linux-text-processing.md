@@ -79,8 +79,36 @@ Created a sample access log and performed:
 - Combining Linux commands using pipes.
 
 ## Screenshots
-Screenshots are available in:
-`screenshots/lab-12-linux-text-processing/`
+
+### 1. grep Command
+Searching for specific words and patterns in text files.
+
+![grep command](../screenshots/lab-12-linux-text-processing/01-grep-command.png)
+
+### 2. sort Command
+Arranging text alphabetically and numerically.
+
+![sort command](../screenshots/lab-12-linux-text-processing/02-sort-command.png)
+
+### 3. uniq Command
+Identifying and counting duplicate lines.
+
+![uniq command](../screenshots/lab-12-linux-text-processing/03-uniq-command.png)
+
+### 4. wc Command
+Counting lines, words, bytes, and characters.
+
+![wc command](../screenshots/lab-12-linux-text-processing/04-wc-command.png)
+
+### 5. cut Command
+Extracting specific fields and columns from text files.
+
+![cut command](../screenshots/lab-12-linux-text-processing/05-cut-command.png)
+
+### 6. Text Processing Mini Project
+Combining Linux commands to analyse log files.
+
+![text processing practice](../screenshots/lab-12-linux-text-processing/06-text-processing-practice.png)
 
 ## Conclusion
 Successfully completed Linux text-processing practical exercises using grep, sort, uniq, wc, and cut. These commands provide essential skills for Linux administration, log analysis, and cybersecurity.
