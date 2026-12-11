@@ -49,22 +49,22 @@ Used tar -xzvf to extract the compressed archive.
 ## Screenshots
 
 ### 1. Sample Files Created
-![Sample Files](../screenshots/lab-12-archive-backup/01-sample-files-created.png)
+![Sample Files](../screenshots/lab-13-archive-backup/01-sample-files-created.png)
 
 ### 2. TAR Archive Created
-![TAR Archive](../screenshots/lab-12-archive-backup/02-tar-archive-created.png)
+![TAR Archive](../screenshots/lab-13-archive-backup/02-tar-archive-created.png)
 
 ### 3. TAR Archive Extracted
-![TAR Extracted](../screenshots/lab-12-archive-backup/03-tar-archive-extracted.png)
+![TAR Extracted](../screenshots/lab-13-archive-backup/03-tar-archive-extracted.png)
 
 ### 4. GZIP Compression
-![GZIP Compression](../screenshots/lab-12-archive-backup/04-gzip-compression.png)
+![GZIP Compression](../screenshots/lab-13-archive-backup/04-gzip-compression.png)
 
 ### 5. GUNZIP Decompression
-![GUNZIP Decompression](../screenshots/lab-12-archive-backup/05-gunzip-decompression.png)
+![GUNZIP Decompression](../screenshots/lab-13-archive-backup/05-gunzip-decompression.png)
 
 ### 6. Compressed Backup and Restore
-![Backup Restore](../screenshots/lab-12-archive-backup/06-compressed-backup-and-restore.png)
+![Backup Restore](../screenshots/lab-13-archive-backup/06-compressed-backup-and-restore.png)
 
 ## Key Learnings
 
