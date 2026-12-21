@@ -133,21 +133,45 @@ Purpose: Displays RAM and swap memory usage.
 | df -h | Check disk usage |
 | free -h | Check memory usage |
 
-## 6. Screenshots
+## 6. Screenshots and Evidence
 
-Screenshots will be stored in:
+The following screenshots demonstrate the Linux server basics and navigation practical exercises completed during Day 02.
 
-`../screenshots/`
+### 1. User and Hostname
 
-Planned screenshots:
+![User and Hostname](../screenshots/day-02-server-basics/01-user-and-hostname.png)
 
-1. Current user and hostname
-2. Linux directory navigation
-3. Listing files and hidden directories
-4. Ubuntu operating system information
-5. Network interface and IP address
-6. Disk and memory information
+Commands practiced: `whoami`, `hostname`.
 
+### 2. Linux Directory Navigation
+
+![Linux Directory Navigation](../screenshots/day-02-server-basics/02-linux-directory-navigation.png)
+
+Commands practiced: `pwd`, `ls`, `ls -l`, `ls -la`, `cd`.
+
+### 3. Ubuntu System Information
+
+![Ubuntu System Information](../screenshots/day-02-server-basics/03-ubuntu-system-information.png)
+
+Commands practiced: `cat /etc/os-release`, `uname -a`.
+
+### 4. Network IP Address
+
+![Network IP Address](../screenshots/day-02-server-basics/04-network-ip-address.png)
+
+Commands practiced: `ip addr`, `ip route`.
+
+### 5. Disk Usage
+
+![Disk Usage](../screenshots/day-02-server-basics/05-disk-usage.png)
+
+Command practiced: `df -h`.
+
+### 6. Memory Usage
+
+![Memory Usage](../screenshots/day-02-server-basics/06-memory-usage.png)
+
+Command practiced: `free -h`.
 ## 7. What I Learned
 
 1. Understood the Linux directory structure.
