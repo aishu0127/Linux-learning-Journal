@@ -51,9 +51,37 @@ The Ubuntu installer started, but the installation did not complete successfully
 
 Inspect the installer report and logs, correct the underlying issue, and retry the installation.
 
-## 5. Screenshots
+## 5. Screenshots and Evidence
 
-Screenshots documenting the VM configuration, boot process and installation error will be stored in the project's `screenshots/` folder.
+### 1. UTM Virtual Machine Configuration
+
+![UTM VM Configuration](../screenshots/day-01-server-installation/01-utm-vm-configuration.png)
+
+This screenshot shows the Ubuntu Server virtual machine configuration in UTM.
+
+### 2. Ubuntu Server Installer
+
+![Ubuntu Server Installer](../screenshots/day-01-server-installation/02-ubuntu-server-installer.png)
+
+This screenshot shows the Ubuntu Server ARM64 installer.
+
+### 3. Ubuntu Server Installation Complete
+
+![Ubuntu Server Installation Complete](../screenshots/day-01-server-installation/03-ubuntu-server-installation-complete.png)
+
+This screenshot documents the completed Ubuntu Server installation.
+
+### 4. Server Login and System Information
+
+![Server Login and System Information](../screenshots/day-01-server-installation/04-server-login-and-system-information.png)
+
+This screenshot shows the server login and system information.
+
+### 5. SSH Service Status
+
+![SSH Service Status](../screenshots/day-01-server-installation/05-ssh-service-status.png)
+
+This screenshot shows the SSH service status.
 
 ## 6. Learning Outcomes
 
