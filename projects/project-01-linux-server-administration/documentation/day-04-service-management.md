@@ -127,19 +127,19 @@ sudo systemctl is-enabled apache2
 
 ### 1. Apache2 Service Stopped
 
-![Apache2 stopped](../screenshots/day-04-service-management/11-apache-stop-service.png)
+![Apache2 stopped](../screenshots/day-04-service-management/01-apache-stop-service.png)
 
 ### 2. Apache2 Service Started
 
-![Apache2 started](../screenshots/day-04-service-management/12-apache-start-service.png)
+![Apache2 started](../screenshots/day-04-service-management/02-apache-start-service.png)
 
 ### 3. Apache2 Service Enabled
 
-![Apache2 enabled](../screenshots/day-04-service-management/13-apache-enable-service.png)
+![Apache2 enabled](../screenshots/day-04-service-management/03-apache-enable-service.png)
 
 ### 4. Apache2 Service Restarted
 
-![Apache2 restarted](../screenshots/day-04-service-management/14-apache-restart-service.png)
+![Apache2 restarted](../screenshots/day-04-service-management/04-apache-restart-service.png)
 
 ## 7. What I Learned
 
