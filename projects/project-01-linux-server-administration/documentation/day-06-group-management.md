@@ -35,7 +35,7 @@ getent group projectteam
 
 Purpose: Checked the existing user account and previously created group.
 
-![Existing User Check](../screenshots/day-06-group-management/day-06-existing-user-check.png)
+![Existing User Check](../screenshots/day-06-group-management/01-existing-user-check.png)
 
 ## Practical 2 – Create Groups
 
@@ -55,7 +55,7 @@ getent group securityteam
 
 Purpose: Created two Linux groups named developers and securityteam.
 
-![Create Groups](../screenshots/day-06-group-management/day-06-create-groups.png)
+![Create Groups](../screenshots/day-06-group-management/02-create-group.png)
 
 ## Practical 3 – Add User to Groups
 
@@ -73,7 +73,7 @@ groups labuser
 
 Purpose: Added the labuser account to multiple supplementary groups.
 
-![Add User to Groups](../screenshots/day-06-group-management/day-06-add-user-to-groups.png)
+![Add User to Groups](../screenshots/day-06-group-management/03-add-user-to-groups.png)
 
 ## Practical 4 – Verify Group Memberships
 
@@ -87,7 +87,7 @@ getent group securityteam
 
 Purpose: Verified user IDs, group IDs and group memberships.
 
-![Verify Group Memberships](../screenshots/day-06-group-management/day-06-verify-group-memberships.png)
+![Verify Group Memberships](../screenshots/day-06-group-management/04-verify-group-membership.png)
 
 ## Practical 5 – Remove User from a Group
 
@@ -106,7 +106,7 @@ getent group securityteam
 
 Purpose: Removed labuser from securityteam while retaining other group memberships.
 
-![Remove User from Group](../screenshots/day-06-group-management/day-06-remove-user-from-group.png)
+![Remove User from Group](../screenshots/day-06-group-management/05-remove-user-from-group.png)
 
 ## Practical 6 – Primary and Secondary Groups
 
@@ -119,7 +119,7 @@ getent group "$(id -gn labuser)"
 
 Purpose: Identified the primary group and understood supplementary group memberships.
 
-![Primary and Secondary Groups](../screenshots/day-06-group-management/day-06-primary-secondary-groups.png)
+![Primary and Secondary Groups](../screenshots/day-06-group-management/06-primary-secondary-groups.png)
 
 ## Key Learnings
 
