@@ -35,7 +35,7 @@ groups
 
 Purpose: Identified the currently logged-in user and checked user and group information.
 
-![Current User Information](../screenshots/day-05-user-management/day-05-current-user-info.png)
+![Current User Information](../screenshots/day-05-user-management/01-current-user-info.png)
 
 ## Practical 2 – Create a New User
 
@@ -52,7 +52,7 @@ id labuser
 ls -ld /home/labuser
 ```
 
-![Create User](../screenshots/day-05-user-management/day-05-create-user.png)
+![Create User](../screenshots/day-05-user-management/02-create-user.png)
 
 ## Practical 3 – Set User Password
 
@@ -63,7 +63,7 @@ sudo passwd labuser
 
 Purpose: Set or changed the password for the newly created user.
 
-![Set Password](../screenshots/day-05-user-management/day-05-set-password.png)
+![Set Password](../screenshots/day-05-user-management/03-set-password.png)
 
 ## Practical 4 – Modify User Account
 
@@ -79,7 +79,7 @@ getent passwd labuser
 
 Purpose: Modified the descriptive information associated with the user account.
 
-![Modify User](../screenshots/day-05-user-management/day-05-modify-user.png)
+![Modify User](../screenshots/day-05-user-management/04-modify-user.png)
 
 ## Practical 5 – Group Management
 
@@ -92,7 +92,7 @@ groups labuser
 
 Purpose: Created a new group and added the user to that group.
 
-![Group Management](../screenshots/day-05-user-management/day-05-group-management.png)
+![Group Management](../screenshots/day-05-user-management/05-group-management.png)
 
 ## Practical 6 – Grant Sudo Privileges
 
@@ -106,7 +106,7 @@ sudo -l
 
 Purpose: Added the user to the sudo group and verified administrative privileges.
 
-![Sudo Privileges](../screenshots/day-05-user-management/day-05-sudo-privileges.png)
+![Sudo Privileges](../screenshots/day-05-user-management/06-sudo-privileges.png)
 
 ## Practical 7 – Remove Sudo Privileges
 
@@ -118,7 +118,7 @@ groups labuser
 
 Purpose: Removed the user from the sudo group without deleting the account.
 
-![Remove Sudo Privileges](../screenshots/day-05-user-management/day-05-remove-sudo.png)
+![Remove Sudo Privileges](../screenshots/day-05-user-management/07-remove-sudo.png)
 
 ## Key Learnings
 
