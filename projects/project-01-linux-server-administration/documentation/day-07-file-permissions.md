@@ -11,6 +11,20 @@ The objective of this practical was to understand Linux file permissions, includ
 - Project: Linux Server Administration
 - Lab: Day 07 – File Permissions
 
+## Practical 1 – User and Group Verification
+
+Commands:
+
+```bash
+whoami
+id labuser
+getent group developers
+```
+
+Purpose: Checked the current user, existing user account and developers group before starting the file permissions practical.
+
+![User and Group Verification](../screenshots/day-07-file-permissions/01-user-group-check.png)
+
 ## Linux Permission Types
 
 | Permission | Symbol | Numeric Value |
@@ -18,6 +32,12 @@ The objective of this practical was to understand Linux file permissions, includ
 | Read | r | 4 |
 | Write | w | 2 |
 | Execute | x | 1 |
+
+Linux file permissions are divided into three categories:
+
+- **User (u):** File owner.
+- **Group (g):** Members of the assigned group.
+- **Others (o):** All other users.
 
 ## Commands Practised
 
@@ -31,7 +51,7 @@ The objective of this practical was to understand Linux file permissions, includ
 | `stat` | Displays detailed file information |
 | `sudo -u` | Executes a command as another user |
 
-## Practical 1 – Check Existing Permissions
+## Practical 2 – Check Existing Permissions
 
 Commands:
 
@@ -45,84 +65,112 @@ Purpose: Inspected Linux file permissions and ownership information.
 
 ![Check Permissions](../screenshots/day-07-file-permissions/02-check-permissions.png)
 
-## Practical 2 – Create a Test File
+## Practical 3 – Create a Test File
 
 Commands:
 
 ```bash
-sudo mkdir -p /tmp/day07-permissions-lab
-sudo touch /tmp/day07-permissions-lab/report.txt
-echo "Linux File Permissions Practical - Day 07" | sudo tee /tmp/day07-permissions-lab/report.txt
+sudo mkdir -p /tmp/day-07-permission-lab
+
+sudo touch /tmp/day-07-permission-lab/report.txt
+
+echo "Linux File Permissions Practical - Day 07" | sudo tee /tmp/day-07-permission-lab/report.txt
 ```
 
 Purpose: Created a test directory and file for practising permissions.
 
 ![Create Test File](../screenshots/day-07-file-permissions/03-create-test-file.png)
 
-## Practical 3 – Change Permissions Using chmod
+## Practical 4 – Change Permissions Using chmod
 
-Numeric method:
+### Numeric Method
 
 ```bash
-sudo chmod 755 /tmp/day07-permissions-lab/report.txt
-sudo chmod 644 /tmp/day07-permissions-lab/report.txt
+sudo chmod 755 /tmp/day-07-permission-lab/report.txt
+
+sudo chmod 644 /tmp/day-07-permission-lab/report.txt
 ```
 
-Symbolic method:
+### Symbolic Method
 
 ```bash
-sudo chmod u+x /tmp/day07-permissions-lab/report.txt
-sudo chmod g-w /tmp/day07-permissions-lab/report.txt
-sudo chmod o-r /tmp/day07-permissions-lab/report.txt
+sudo chmod u+x /tmp/day-07-permission-lab/report.txt
+
+sudo chmod g-w /tmp/day-07-permission-lab/report.txt
+
+sudo chmod o-r /tmp/day-07-permission-lab/report.txt
 ```
 
 Purpose: Practised changing file permissions using numeric and symbolic methods.
 
 ![chmod Permissions](../screenshots/day-07-file-permissions/04-chmod-permissions.png)
 
-## Practical 4 – Change Ownership Using chown
+## Practical 5 – Change Ownership Using chown
 
 Commands:
 
 ```bash
-sudo chown labuser:developers /tmp/day07-permissions-lab/report.txt
-ls -l /tmp/day07-permissions-lab/report.txt
+sudo chown labuser:developers /tmp/day-07-permission-lab/report.txt
+
+ls -l /tmp/day-07-permission-lab/report.txt
 ```
 
 Additional commands:
 
 ```bash
-sudo chown labuser /tmp/day07-permissions-lab/report.txt
-sudo chgrp developers /tmp/day07-permissions-lab/report.txt
+sudo chown labuser /tmp/day-07-permission-lab/report.txt
+
+sudo chgrp developers /tmp/day-07-permission-lab/report.txt
 ```
 
-Purpose: Changed file ownership and group ownership.
+Purpose: Changed file ownership and group ownership using chown and chgrp.
 
 ![chown Ownership](../screenshots/day-07-file-permissions/05-chown-ownership.png)
 
-## Practical 5 – Group-Based Permissions
+## Practical 6 – Group-Based Permissions
 
 Commands:
 
 ```bash
-sudo chmod 640 /tmp/day07-permissions-lab/report.txt
-sudo -u labuser cat /tmp/day07-permissions-lab/report.txt
-sudo -u labuser sh -c 'echo "Testing write permission" >> /tmp/day07-permissions-lab/report.txt'
+sudo chown root:developers /tmp/day-07-permission-lab/report.txt
+
+sudo chmod 640 /tmp/day-07-permission-lab/report.txt
+
+ls -l /tmp/day-07-permission-lab/report.txt
 ```
 
-Purpose: Tested read and write access based on group permissions.
+Test read permission:
 
-Expected result: The user can read the file through the developers group but cannot modify it.
+```bash
+sudo -u labuser cat /tmp/day-07-permission-lab/report.txt
+```
+
+Test write permission:
+
+```bash
+sudo -u labuser sh -c 'echo "Testing write permission" >> /tmp/day-07-permission-lab/report.txt'
+```
+
+Purpose: Tested group-based read and write access using Linux file permissions.
+
+Expected result:
+
+- Owner (root): Read and write permissions.
+- Group (developers): Read-only permission.
+- Others: No permissions.
+
+The labuser account can read the file through its developers group membership but cannot modify it.
 
 ![Group Permissions](../screenshots/day-07-file-permissions/06-group-permissions-test.png)
 
-## Practical 6 – Directory Permissions
+## Practical 7 – Directory Permissions
 
 Commands:
 
 ```bash
-sudo chmod 755 /tmp/day07-permissions-lab
-ls -ld /tmp/day07-permissions-lab
+sudo chmod 755 /tmp/day-07-permission-lab
+
+ls -ld /tmp/day-07-permission-lab
 ```
 
 Purpose: Practised directory permissions and understood the difference between file and directory access.
@@ -138,6 +186,7 @@ Purpose: Practised directory permissions and understood the difference between f
 - Understood group ownership using chgrp.
 - Practised group-based access control.
 - Learned the difference between file and directory permissions.
+- Understood how Linux permissions help protect files from unauthorised access.
 
 ## Conclusion
 
