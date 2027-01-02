@@ -73,8 +73,25 @@ This practical improved my understanding of Linux server administration and trou
 
 ## Screenshots
 
-1. Apache service status and configuration test.
-2. Apache configuration error and service failure.
-3. File permission error.
-4. Corrected file permissions and successful HTTP response.
-5. Apache system and error logs.
+The following screenshots demonstrate the practical troubleshooting activities performed during Day 09.
+
+### 1. Apache Service Status and Configuration Test
+![Apache service status](../screenshots/day-09-troubleshooting/01-apache-status-running-configtest.png)
+
+### 2. Apache Configuration Error and Service Failure
+![Apache configuration error](../screenshots/day-09-troubleshooting/02-invalid-config-service-failed.png)
+
+### 3. Apache Configuration Fixed and Service Restored
+![Apache service restored](../screenshots/day-09-troubleshooting/03-config-fixed-service-restored.png)
+
+### 4. File Permission Troubleshooting – chmod 700
+![File permission troubleshooting](../screenshots/day-09-troubleshooting/04-chmod-700-curl-url-typo.png)
+
+### 5. File Permission Updated – chmod 755
+![File permission updated](../screenshots/day-09-troubleshooting/05-chmod-755-curl-301-redirect.png)
+
+### 6. Apache Service Logs Using journalctl
+![Apache service logs](../screenshots/day-09-troubleshooting/06-journalctl-apache-logs.png)
+
+### 7. Apache Error and Access Logs
+![Apache error and access logs](../screenshots/day-09-troubleshooting/07-apache-error-and-access-logs.png)
